@@ -2,17 +2,12 @@ package com.bt.midTerm.models;
 
 import org.springframework.data.annotation.Id;
 
-import lombok.AllArgsConstructor;
-import lombok.NoArgsConstructor;
-
-@NoArgsConstructor
-@AllArgsConstructor
 public class Bank {
 
 	@Id
 	private String id;
 	private String name;
-	private double amount;
+	private String amount;
 
 	public String getName() {
 		return name;
@@ -30,12 +25,24 @@ public class Bank {
 		this.id = id;
 	}
 
-	public double getAmount() {
+	public String getAmount() {
 		return amount;
 	}
 
-	public void setAmount(double amount) {
+	public void setAmount(String amount) {
 		this.amount = amount;
 	}
 
+	public Bank(String id, String name, String amount) {
+		super();
+		this.id = id;
+		this.name = name;
+		this.amount = amount;
+	}
+
+	public Bank() {
+		super();
+	}
+
+	
 }
